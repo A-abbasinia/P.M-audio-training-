@@ -1,0 +1,167 @@
+<div class="min-h-screen bg-[#0D0D0D] text-white font-sans">
+
+  <!-- Header banner -->
+  <header class="text-center pt-10 px-4">
+    <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight font-['JetBrains Mono'] text-white">
+      Backend Audio Learning
+    </h1>
+    <p class="mt-4 text-gray-400 max-w-2xl mx-auto text-sm md:text-base">
+      Listen, code, and become professional — your backend learning journey with focus on depth and practice.
+    </p>
+  </header>
+
+  <!-- Section 1: Mindmap -->
+  <section class="text-center mt-12 md:mt-20 px-4">
+    <h2 class="text-2xl md:text-3xl font-bold text-[#00CED1] font-['JetBrains Mono']">
+      Learning Path Mindmap
+    </h2>
+    <p class="mt-2 text-gray-400 text-sm md:text-base">Click below to view your study journey</p>
+    <button class="mt-6 bg-[#00FF7F] text-black font-semibold px-4 md:px-6 py-2 md:py-3 rounded-lg shadow
+                   hover:brightness-110 hover:scale-105 active:scale-95 transition cursor-pointer
+                   inline-flex items-center gap-2"
+            (click)="openMindmap()">
+      <span class="inline-block w-2 h-2 bg-black rounded-full"></span>
+      View Learning Path
+    </button>
+  </section>
+
+  <!-- Divider line -->
+  <div class="h-px bg-white/10 my-12 md:my-16"></div>
+
+  <!-- Section 2: Audio Lessons -->
+  <section class="px-4 md:px-6">
+    <h2 class="text-xl md:text-2xl font-bold text-[#00CED1] mb-6 md:mb-8 font-['JetBrains Mono']">Audio Lessons</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
+
+      <!-- Lesson 1 -->
+      <div class="bg-[#111827] rounded-xl border border-white/10 p-4 md:p-6 text-center shadow-lg hover:shadow-xl transition">
+        <h3 class="text-base md:text-lg font-semibold text-white">Lesson 1</h3>
+        <p class="text-gray-400 mt-2 text-sm md:text-base">Introduction of Tools and General Process</p>
+        <button class="mt-4 bg-[#00FF7F] text-black font-semibold px-3 md:px-4 py-2 rounded-lg shadow
+                       hover:brightness-110 hover:scale-105 active:scale-95 transition cursor-pointer
+                       inline-flex items-center gap-2"
+                (click)="openAudio('lesson1.mp3')">
+          <span class="text-xl"></span>
+          Play Audio
+        </button>
+      </div>
+
+      <!-- Lesson 2 -->
+      <div class="bg-[#111827] rounded-xl border border-white/10 p-4 md:p-6 text-center shadow-lg hover:shadow-xl transition">
+        <h3 class="text-base md:text-lg font-semibold text-white">Lesson 2</h3>
+        <p class="text-gray-400 mt-2 text-sm md:text-base">Short Introduction to ASP.NET</p>
+        <button class="mt-4 bg-[#00FF7F] text-black font-semibold px-3 md:px-4 py-2 rounded-lg shadow
+                       hover:brightness-110 hover:scale-105 active:scale-95 transition cursor-pointer
+                       inline-flex items-center gap-2"
+                (click)="openAudio('lesson2.mp3')">
+          <span class="text-xl"></span>
+          Play Audio
+        </button>
+      </div>
+
+      <!-- Lesson 3 -->
+      <div class="bg-[#111827] rounded-xl border border-white/10 p-4 md:p-6 text-center shadow-lg hover:shadow-xl transition">
+        <h3 class="text-base md:text-lg font-semibold text-white">Lesson 3</h3>
+        <p class="text-gray-400 mt-2 text-sm md:text-base">First Step: Backend Architecture with ASP.NET</p>
+        <button class="mt-4 bg-[#00FF7F] text-black font-semibold px-3 md:px-4 py-2 rounded-lg shadow
+                       hover:brightness-110 hover:scale-105 active:scale-95 transition cursor-pointer
+                       inline-flex items-center gap-2"
+                (click)="openAudio('lesson3.mp3')">
+          <span class="text-xl"></span>
+          Play Audio
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Tip -->
+    <p class="mt-6 text-xs md:text-sm text-gray-500 text-center">
+      Tip: Use 1.5x speed for concept review; switch to 1x for code walkthroughs.
+    </p>
+  </section>
+
+  <!-- Divider line -->
+  <div class="h-px bg-white/10 my-12 md:my-16"></div>
+
+  <!-- Section 3: FAQ -->
+  <section class="px-4 md:px-6 py-8 md:py-12">
+    <h2 class="text-xl md:text-2xl font-bold text-[#00CED1] mb-6 md:mb-8 font-['JetBrains Mono']">Frequently Asked Questions</h2>
+
+    <div class="space-y-4 md:space-y-6">
+
+      <div class="bg-[#111827] rounded-xl border border-white/10 p-4 md:p-5 shadow-lg hover:shadow-xl transition">
+        <p class="font-semibold text-[#00CED1] text-sm md:text-base">How do I listen to the files?</p>
+        <p class="text-gray-400 text-xs md:text-sm">Click the Play Audio button in each lesson card.</p>
+      </div>
+
+      <div class="bg-[#111827] rounded-xl border border-white/10 p-4 md:p-5 shadow-lg hover:shadow-xl transition">
+        <p class="font-semibold text-[#00CED1] text-sm md:text-base">Do I need internet?</p>
+        <p class="text-gray-400 text-xs md:text-sm">No, once loaded you can listen offline.</p>
+      </div>
+
+      <div class="bg-[#111827] rounded-xl border border-white/10 p-4 md:p-5 shadow-lg flex flex-col md:flex-row items-start md:items-center justify-between hover:shadow-xl transition gap-4 md:gap-0">
+        <div>
+          <p class="font-semibold text-[#00CED1] text-sm md:text-base">Are there quizzes?</p>
+          <p class="text-gray-400 text-xs md:text-sm">Yes, short quizzes will be added in the full version.</p>
+        </div>
+        <button class="bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500
+                       text-white font-bold px-4 md:px-6 py-2 rounded-lg shadow-lg
+                       hover:scale-105 hover:shadow-xl active:scale-95 transition cursor-pointer">
+          Get Subscription
+        </button>
+      </div>
+
+      <div class="bg-[#111827] rounded-xl border border-white/10 p-4 md:p-5 shadow-lg flex flex-col md:flex-row items-start md:items-center justify-between hover:shadow-xl transition gap-4 md:gap-0">
+        <div>
+          <p class="font-semibold text-[#00CED1] text-sm md:text-base">Is there a full tutorial too?</p>
+          <p class="text-gray-400 text-xs md:text-sm">Yes, complete specialized tutorials are available, and all of them are in audio format on the website.</p>
+        </div>
+        <button class="bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500
+                       text-white font-bold px-4 md:px-6 py-2 rounded-lg shadow-lg
+                       hover:scale-105 hover:shadow-xl active:scale-95 transition cursor-pointer">
+          Get Subscription
+        </button>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- Audio Modal -->
+<div *ngIf="showModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center px-4">
+  <div class="bg-[#111827] rounded-2xl p-4 md:p-6 w-full max-w-md md:max-w-lg border border-white/10 shadow-2xl">
+    <h3 class="text-base md:text-lg font-bold text-white">Audio Lesson</h3>
+    <audio [src]="currentAudio" controls autoplay
+           class="w-full mt-4 rounded-lg border border-white/10 bg-[#0D0D0D]"></audio>
+    <div class="mt-4 flex flex-col md:flex-row justify-between items-center gap-4 md:gap-0">
+      <div class="flex items-center gap-2">
+        <label class="text-gray-400 text-xs md:text-sm">Speed</label>
+        <select class="bg-black/40 text-white rounded px-2 py-1 border border-white/10
+                       hover:border-[#00CED1] cursor-pointer text-xs md:text-sm"
+                (change)="setPlaybackRate($event)">
+          <option value="1">1x</option>
+          <option value="1.25">1.25x</option>
+          <option value="1.5">1.5x</option>
+          <option value="2">2x</option>
+        </select>
+      </div>
+      <button class="bg-red-500 text-white px-4 py-2 rounded-lg shadow
+                     hover:bg-red-600 active:scale-95 transition cursor-pointer w-full md:w-auto"
+              (click)="closeAudio()">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Mindmap Modal -->
+<div *ngIf="showMindmap" class="fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center px-4">
+  <div class="bg-[#111827] rounded-2xl p-4 md:p-6 w-full max-w-4xl border border-white/10 shadow-2xl">
+    <h3 class="text-base md:text-lg font-bold text-white mb-4">Learning Path (Zoom in)</h3>
+    <img src="assets/images/mindmap.png" alt="Mindmap"
+         class="rounded-lg shadow-lg max-h-[70vh] md:max-h-[80vh] w-full md:w-auto object-contain mx-auto">
+    <div class="flex justify-end">
+      <button class="mt-4 bg-red-500 text-white px-4 py-2 rounded-lg shadow
+                     hover:bg-red-600 active:scale-95 transition cursor-pointer"
+              (click)="closeMindmap()">Close</button>
+    </div>
+  </div>
+</div>
